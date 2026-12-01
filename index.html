@@ -242,6 +242,9 @@ h1 { margin: 0; font: normal clamp(2.35rem, 3.7vw, 3.15rem)/1.1 var(--serif); le
 .affiliation { margin: 0; color: var(--muted); font: 1.05rem/1.48 var(--sans); }
 .portrait-frame { grid-area: portrait; align-self: stretch; position: relative; }
 .portrait { position: absolute; top: 0; right: 0; display: block; height: 100%; width: auto; max-width: 100%; object-fit: cover; border-radius: 3px; }
+@media (width > 40rem) {
+  .portrait { transform: scale(1.1); transform-origin: right center; }
+}
 .contact { grid-area: contact; align-self: start; font: 1rem/1.55 var(--sans); }
 .contact p { margin: 0; }
 .contact-links { display: flex; align-items: center; flex-wrap: wrap; gap: 0 .55rem; }
@@ -306,7 +309,7 @@ h1 { margin: 0; font: normal clamp(2.35rem, 3.7vw, 3.15rem)/1.1 var(--serif); le
 @media (max-width: 40rem) {
   .masthead { min-height: 3.25rem; font-size: .95rem; gap: 1.15rem; }
   .profile { grid-template-columns: 1fr; grid-template-areas: "portrait" "identity" "contact"; gap: 1.25rem; padding: 2rem 0 2.1rem; }
-  .portrait-frame { width: 7rem; aspect-ratio: 1; justify-self: start; }
+  .portrait-frame { width: 7.7rem; aspect-ratio: 1; justify-self: start; }
   h1 { font-size: 2.15rem; }
   .field { margin: .7rem 0 .5rem; max-width: 30ch; }
   .affiliation { font-size: 1rem; }
