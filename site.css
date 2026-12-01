@@ -208,6 +208,7 @@
   --ink: #232a2c;
   --muted: #505b60;
   --line: #d6dad7;
+  --nav-accent: #405f73;
   --red: #902d39;
   --link: #245673;
   --sans: "Source Sans 3", Arial, sans-serif;
@@ -221,20 +222,20 @@ a:focus-visible, [tabindex="0"]:focus-visible { outline: 2px solid var(--link); 
 .skip { position: absolute; top: 0; left: .5rem; transform: translateY(-150%); padding: .5rem 1rem; background: white; z-index: 2; }
 .skip:focus { transform: none; }
 .wrap { max-width: 70rem; width: calc(100% - clamp(2.5rem, 10vw, 9rem)); margin-inline: auto; }
-.site-header { border-top: 3px solid var(--red); border-bottom: 1px solid var(--line); }
+.site-header { border-top: 3px solid var(--nav-accent); border-bottom: 1px solid var(--line); }
 .masthead { display: flex; align-items: center; flex-wrap: wrap; min-height: 3.75rem; gap: clamp(1rem, 2.6vw, 2rem); font: 500 1rem/1.3 var(--sans); }
 .masthead a { position: relative; padding: .75rem 0; text-decoration: none; color: var(--muted); }
 .masthead a:hover { color: var(--ink); text-decoration: underline; }
 .masthead a[aria-current] { color: var(--ink); font-weight: 650; }
-.masthead a[aria-current]::after { content: ""; position: absolute; bottom: .36rem; left: 0; right: 0; height: 2px; background: var(--red); }
-.profile { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(13rem, .8fr); grid-template-areas: "identity portrait" "contact portrait"; align-content: center; align-items: end; gap: 1.4rem clamp(2.5rem, 8vw, 7.75rem); padding: clamp(2.5rem, 5vw, 4.25rem) 0; }
-.identity { grid-area: identity; }
-.eyebrow { margin: 0 0 .55rem; font: 600 .8rem/1.4 var(--sans); color: var(--red); letter-spacing: .115em; text-transform: uppercase; }
-h1 { margin: 0; font: normal clamp(2.35rem, 3.7vw, 3.15rem)/1.1 var(--serif); letter-spacing: -.04em; }
-.field { max-width: 31ch; margin: 1rem 0 .6rem; font: normal clamp(1.25rem, 2.1vw, 1.65rem)/1.3 var(--serif); letter-spacing: -.025em; }
+.masthead a[aria-current]::after { content: ""; position: absolute; bottom: .36rem; left: 0; right: 0; height: 2px; background: var(--nav-accent); }
+.profile { display: grid; grid-template-columns: minmax(0, 1fr) clamp(17rem, 37vw, 24rem); align-items: center; gap: clamp(1.5rem, 5vw, 5rem); padding: clamp(2rem, 3.8vw, 3rem) 0; }
+.profile-copy { display: grid; gap: 1.4rem; }
+h1 { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var(--serif); letter-spacing: -.04em; }
+.field { margin: .75rem 0 .5rem; font: normal clamp(1.05rem, 1.75vw, 1.25rem)/1.38 var(--serif); letter-spacing: -.015em; }
 .affiliation { margin: 0; color: var(--muted); font: 1.05rem/1.48 var(--sans); }
-.portrait { grid-area: portrait; display: block; width: 100%; max-width: 19.75rem; aspect-ratio: 1; height: auto; align-self: center; justify-self: end; border-radius: 3px; }
-.contact { grid-area: contact; align-self: start; font: 1rem/1.55 var(--sans); }
+.portrait-frame { width: 100%; }
+.portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; min-height: 21rem; object-fit: cover; border-radius: 3px; }
+.contact { font: 1rem/1.55 var(--sans); }
 .contact p { margin: 0; }
 .contact-links { display: flex; align-items: center; flex-wrap: wrap; gap: 0 .55rem; }
 .contact-links a { text-decoration: underline; text-decoration-color: #a8bac0; }
@@ -297,10 +298,10 @@ h1 { margin: 0; font: normal clamp(2.35rem, 3.7vw, 3.15rem)/1.1 var(--serif); le
 }
 @media (max-width: 40rem) {
   .masthead { min-height: 3.25rem; font-size: .95rem; gap: 1.15rem; }
-  .profile { grid-template-columns: 1fr; grid-template-areas: "portrait" "identity" "contact"; gap: 1.25rem; padding: 2rem 0 2.1rem; }
-  .portrait { width: 7rem; justify-self: start; }
-  .eyebrow { margin-bottom: .35rem; }
-  h1 { font-size: 2.15rem; }
+  .profile { grid-template-columns: 1fr; gap: 1.25rem; padding: 2rem 0 2.1rem; }
+  .profile-copy { gap: 1.25rem; }
+  .portrait-frame { grid-row: 1; width: 10.875rem; }
+  .portrait { min-height: 0; }
   .field { margin: .7rem 0 .5rem; max-width: 30ch; }
   .affiliation { font-size: 1rem; }
   .section { padding: 1.8rem 0; gap: 1rem; }
