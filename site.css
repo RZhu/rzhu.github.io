@@ -223,18 +223,26 @@ a:focus-visible, [tabindex="0"]:focus-visible { outline: 2px solid var(--link); 
 .skip:focus { transform: none; }
 .wrap { max-width: 70rem; width: calc(100% - clamp(2.5rem, 10vw, 9rem)); margin-inline: auto; }
 .site-header { border-top: 3px solid var(--nav-accent); border-bottom: 1px solid var(--line); }
-.masthead { display: flex; align-items: center; flex-wrap: wrap; min-height: 3.75rem; gap: clamp(1rem, 2.6vw, 2rem); font: 500 1rem/1.3 var(--sans); }
+.masthead { display: flex; align-items: center; flex-wrap: wrap; min-height: 3.75rem; gap: clamp(1rem, 2.6vw, 2rem); font: 500 1.125rem/1.3 var(--sans); }
 .masthead a { position: relative; padding: .75rem 0; text-decoration: none; color: var(--muted); }
 .masthead a:hover { color: var(--ink); text-decoration: underline; }
 .masthead a[aria-current] { color: var(--ink); font-weight: 650; }
 .masthead a[aria-current]::after { content: ""; position: absolute; bottom: .36rem; left: 0; right: 0; height: 2px; background: var(--nav-accent); }
-.profile { display: grid; grid-template-columns: minmax(0, 1fr) clamp(17rem, 37vw, 24rem); align-items: center; gap: clamp(1.5rem, 5vw, 5rem); padding: clamp(2rem, 3.8vw, 3rem) 0; }
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0, max-content) clamp(16.25rem, 35vw, 22.75rem);
+  justify-content: start;
+  align-items: center;
+  gap: clamp(1.25rem, 2.8vw, 2.5rem);
+  padding: clamp(2rem, 3.8vw, 3rem) 0;
+  padding-inline-end: clamp(.75rem, 3vw, 2.5rem);
+}
 .profile-copy { display: grid; gap: 1.4rem; }
 h1 { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var(--serif); letter-spacing: -.04em; }
 .field { margin: .75rem 0 .5rem; font: normal clamp(1.05rem, 1.75vw, 1.25rem)/1.38 var(--serif); letter-spacing: -.015em; }
 .affiliation { margin: 0; color: var(--muted); font: 1.05rem/1.48 var(--sans); }
 .portrait-frame { width: 100%; }
-.portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; min-height: 21rem; object-fit: cover; border-radius: 3px; }
+.portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; min-height: 20rem; object-fit: cover; border-radius: 3px; }
 .contact { font: 1rem/1.55 var(--sans); }
 .contact p { margin: 0; }
 .contact-links { display: flex; align-items: center; flex-wrap: wrap; gap: 0 .55rem; }
@@ -243,8 +251,14 @@ h1 { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var(--serif); l
 .link-dot { color: #707c81; }
 .section { display: grid; grid-template-columns: minmax(8.5rem, .55fr) minmax(0, 2fr); gap: 1rem clamp(1.8rem, 5.5vw, 5.1rem); padding: clamp(2rem, 4vw, 3.25rem) 0; border-top: 1px solid var(--line); }
 .section > h2 { margin: 0; padding-top: .1rem; font: 500 clamp(1.5rem, 2.3vw, 1.85rem)/1.17 var(--serif); letter-spacing: -.04em; }
-.bio-copy { max-width: 70ch; }
-.bio-copy p { margin: 0; font-size: 1.075rem; line-height: 1.7; }
+.bio-copy { display: block; }
+.bio-copy p {
+  margin: 0;
+  font-size: 1.075rem;
+  line-height: 1.7;
+  text-align: justify;
+  hyphens: auto;
+}
 .listing-page { padding-bottom: 4rem; }
 .listing-header { padding: clamp(2rem, 4vw, 3.5rem) 0 clamp(1.8rem, 3vw, 2.4rem); }
 .section-links { display: flex; flex-wrap: wrap; gap: .45rem 1.25rem; margin-top: 1.2rem; font: 500 1rem/1.5 var(--sans); }
@@ -294,13 +308,12 @@ h1 { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var(--serif); l
 @media (max-width: 54rem) {
   .section, .catalog-section { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
   .section > h2 { font-size: 1.45rem; }
-  .bio-copy { max-width: 70ch; }
 }
 @media (max-width: 40rem) {
-  .masthead { min-height: 3.25rem; font-size: .95rem; gap: 1.15rem; }
+  .masthead { min-height: 3.25rem; font-size: 1.0625rem; gap: 1.15rem; }
   .profile { grid-template-columns: 1fr; gap: 1.25rem; padding: 2rem 0 2.1rem; }
   .profile-copy { gap: 1.25rem; }
-  .portrait-frame { grid-row: 1; width: 10.875rem; }
+  .portrait-frame { grid-row: 1; width: 10.375rem; }
   .portrait { min-height: 0; }
   .field { margin: .7rem 0 .5rem; max-width: 30ch; }
   .affiliation { font-size: 1rem; }
