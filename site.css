@@ -239,13 +239,9 @@ h1, .site-name { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var
 .field { margin: .75rem 0 .5rem; font: normal clamp(1.05rem, 1.75vw, 1.25rem)/1.38 var(--serif); letter-spacing: -.015em; }
 .affiliation {
   margin: 0;
-  padding-inline-start: 1.1em;
-  list-style-type: "–\2002";
   color: var(--muted);
   font: 1.05rem/1.48 var(--sans);
 }
-.affiliation li::marker { color: #69777a; }
-.affiliation li + li { margin-block-start: .15em; }
 .portrait-frame { width: clamp(16.25rem, 35vw, 22.75rem); max-width: 100%; justify-self: center; }
 .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; min-height: 20rem; object-fit: cover; border-radius: 3px; }
 .contact { font: 1rem/1.55 var(--sans); }
