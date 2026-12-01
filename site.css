@@ -230,18 +230,15 @@ a:focus-visible, [tabindex="0"]:focus-visible { outline: 2px solid var(--link); 
 .masthead a[aria-current]::after { content: ""; position: absolute; bottom: .36rem; left: 0; right: 0; height: 2px; background: var(--nav-accent); }
 .profile {
   display: grid;
-  grid-template-columns: minmax(0, max-content) clamp(16.25rem, 35vw, 22.75rem);
-  justify-content: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
-  gap: clamp(1.25rem, 2.8vw, 2.5rem);
   padding: clamp(2rem, 3.8vw, 3rem) 0;
-  padding-inline-end: clamp(.75rem, 3vw, 2.5rem);
 }
 .profile-copy { display: grid; gap: 1.4rem; }
-h1 { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var(--serif); letter-spacing: -.04em; }
+h1, .site-name { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var(--serif); letter-spacing: -.04em; }
 .field { margin: .75rem 0 .5rem; font: normal clamp(1.05rem, 1.75vw, 1.25rem)/1.38 var(--serif); letter-spacing: -.015em; }
 .affiliation { margin: 0; color: var(--muted); font: 1.05rem/1.48 var(--sans); }
-.portrait-frame { width: 100%; }
+.portrait-frame { width: clamp(16.25rem, 35vw, 22.75rem); max-width: 100%; justify-self: center; }
 .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; min-height: 20rem; object-fit: cover; border-radius: 3px; }
 .contact { font: 1rem/1.55 var(--sans); }
 .contact p { margin: 0; }
@@ -313,7 +310,7 @@ h1 { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var(--serif); l
   .masthead { min-height: 3.25rem; font-size: 1.0625rem; gap: 1.15rem; }
   .profile { grid-template-columns: 1fr; gap: 1.25rem; padding: 2rem 0 2.1rem; }
   .profile-copy { gap: 1.25rem; }
-  .portrait-frame { grid-row: 1; width: 10.375rem; }
+  .portrait-frame { grid-row: 1; width: 10.375rem; justify-self: start; }
   .portrait { min-height: 0; }
   .field { margin: .7rem 0 .5rem; max-width: 30ch; }
   .affiliation { font-size: 1rem; }
@@ -325,4 +322,74 @@ h1 { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var(--serif); l
     transform: translate(.65rem, -72%);
     text-align: left;
   }
+}
+
+.page-masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2.5rem;
+  padding-block: 1.2rem;
+}
+.page-masthead .field { margin: .35rem 0 0; }
+.page-masthead .masthead { min-height: auto; flex-wrap: nowrap; }
+
+.listing-page .listing-header { padding-top: clamp(1.75rem, 3vw, 2.75rem); }
+@media (width > 54rem) {
+  .listing-page .catalog-section,
+  .listing-page .listing-header {
+    display: grid;
+    grid-template-columns: minmax(0, .5fr) minmax(0, 1fr);
+    column-gap: clamp(2rem, 4.5vw, 4rem);
+  }
+  .listing-page .section-links { align-self: center; margin-top: 0; }
+}
+@media (max-width: 40rem) {
+  .page-masthead { flex-wrap: wrap; gap: .5rem 1.25rem; padding-block: 1rem .4rem; }
+  .page-masthead .field { max-width: none; }
+}
+
+.home-columns {
+  display: grid;
+  grid-template-columns: minmax(0, .5fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  padding-block: clamp(1.75rem, 3vw, 2.75rem) 3rem;
+}
+.profile-details { min-width: 0; }
+.profile-details .portrait { min-height: 0; }
+.profile-caption { margin-top: 1rem; }
+.profile-caption .contact { margin-top: .85rem; }
+.profile-caption .contact-links { margin-top: .2rem; }
+.home-reading { min-width: 0; }
+.home-reading .section {
+  display: block;
+  margin-top: clamp(1.5rem, 2.6vw, 2.25rem);
+  padding: clamp(1.25rem, 2vw, 1.75rem) 0 0;
+}
+.home-reading .section > h2 { padding: 0; margin-bottom: 1.15rem; }
+
+@media (max-width: 48rem) {
+  .home-columns { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .profile-details {
+    display: grid;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1fr);
+    gap: clamp(1.5rem, 4vw, 2.25rem);
+    align-items: center;
+  }
+  .profile-caption { margin: 0; }
+}
+@media (max-width: 40rem) {
+  .home-columns { padding-top: 1.5rem; }
+}
+@media (max-width: 30rem) {
+  .profile-details {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    grid-template-areas: "portrait affiliation" "contact contact";
+    gap: .85rem 1rem;
+  }
+  .profile-details .portrait { grid-area: portrait; }
+  .profile-caption { display: contents; }
+  .profile-caption .affiliation { grid-area: affiliation; }
+  .profile-caption .contact { grid-area: contact; margin: 0; }
 }
