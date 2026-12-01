@@ -1,214 +1,46 @@
-
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<!doctype html>
+<html lang="en">
 <head>
-<meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<link rel="stylesheet" href="jemdoc.css" type="text/css" />
-<style>
-		p.big {
-		line-height: 1.8;
-		}
-</style>
-<title>Ruihao in HTML Format</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruihao Zhu | Cornell University</title>
+  <meta name="description" content="Ruihao Zhu’s academic homepage at Cornell University. Biography, selected projects, and contact information.">
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
-<table summary="Table for page layout." id="tlayout">
-<tr valign="top">
-<td id="layout-menu">
-<div class="menu-item"><a href="index.html" class="current">Home</a></div>
-<div class="menu-item"><a href="pub.html">Research</a></div>
-<div class="menu-item"><a href="award.html">Awards</a></div>
-</td>
-<td id="layout-content">
-<div id="toptitle">
-<h1>Ruihao Zhu</h1>
-</div>
-<table class="imgtable"><td>
-<img src="ruihao.jpeg" alt="Ruihao Zhu" height="300" width="300" />&nbsp;</td>
-</td>
-<td align="left"><p class="big">
-		Assistant Professor of Operations, Technology, and Information Management<br>
-		Peter and Stephanie Nolan School of Hotel Administration<br>
-		Cornell SC Johnson College of Business<br>
-	</p>
-	<h3>Contact</h3>
-	<p class="big">
-			Email: ruihao.zhu[AT]cornell.edu<br />
-			<a href="https://business.cornell.edu/faculty-research/faculty/rz383/">Official Page</a> | <a href="https://scholar.google.com/citations?user=n6Izbu4AAAAJ&hl=en">Google Scholar</a> | <a href="https://www.linkedin.com/in/ruihaozhu/">LinkedIn</a>
-			</p>
-	</td></table>
-<h2>Biography</h2>
-<p class="big" align="justify">
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap masthead" aria-label="Main navigation">
+      <a href="#top" aria-current="page">Home</a>
+      <a href="#selected-projects">Projects</a>
+      <a href="pub.html">Research</a>
+      <a href="award.html">Awards</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+      <header class="profile">
+    <div class="identity">
+      <p class="eyebrow">Assistant Professor</p>
+      <h1>Ruihao Zhu</h1>
+      <p class="field">Operations, Technology, and Information Management</p>
+      <p class="affiliation">Peter and Stephanie Nolan School of Hotel Administration<br>Cornell SC Johnson College of Business</p>
+    </div>
+    <img class="portrait" width="600" height="600" src="assets/ruihao.jpg" alt="Ruihao Zhu">
+    <div class="contact" aria-label="Contact and profiles">
+      <p>ruihao.zhu[AT]cornell.edu</p>
+      <div class="contact-links"><a href="https://business.cornell.edu/faculty-research/faculty/rz383/">Cornell profile</a><span class="link-dot" aria-hidden="true">·</span><a href="https://scholar.google.com/citations?user=n6Izbu4AAAAJ&amp;hl=en">Google Scholar</a><span class="link-dot" aria-hidden="true">·</span><a href="https://www.linkedin.com/in/ruihaozhu/">LinkedIn</a></div>
+    </div>
+  </header>
+  <section class="section" aria-labelledby="biography">
+    <h2 id="biography">Biography</h2>
+    <div class="bio-copy">
+      <p>
 Ruihao Zhu is an Assistant Professor at the Cornell SC Johnson College of Business. He designs AI and data science methods for the digital economy and revenue management. He currently serves as an Associate Editor for the <i>INFORMS Journal on Data Science</i> and as an Area Chair for <i>NeurIPS</i>, <i>ICLR</i>, and <i>ICML</i>. Ruihao received his Ph.D. degree (advisor: <a href="https://slevi1.mit.edu/" target="_blank">David Simchi-Levi</a>) from MIT (2021) and his bachelor degrees from the Shanghai Jiao Tong University (2015) and the University of Michigan (2015).</p>
-    
-
-<h2 id="selected-projects">Selected Projects</h2>
-<!-- Airline case study from the LEAN-LLM-OPT project page, adapted for jemdoc. -->
-<section id="lean-airline-study" aria-labelledby="lean-project-title">
-  <style>
-	#lean-airline-study .project-heading h3 {
-  	  color: #2D3748;
-	}
-    #lean-airline-study {
-      container-type: inline-size;
-      margin: 0 0 1em;
-      font-family: inherit;
-      font-size: inherit;
-      line-height: 1.8;
-    }
-    #lean-airline-study .airline-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
-      align-items: stretch;
-      gap: 1em;
-      margin-top: 0.8em;
-    }
-    #lean-airline-study .project-heading {
-      padding: 0.35em 0;
-    }
-    #lean-airline-study .project-heading h3 { margin: 0; padding: 0; }
-    #lean-airline-study .project-links { display: block; margin-top: 0.18em; }
-    #lean-airline-study .project-links a { white-space: nowrap; }
-    #lean-airline-study .project-links img {
-      width: 1em;
-      height: 1em;
-      margin-inline-end: 0.3em;
-      vertical-align: -0.13em;
-    }
-    #lean-airline-study .airline-map-card {
-      margin: 0;
-      border: 1px solid #c5d5e5;
-      border-radius: 0.8em;
-      background: #fff;
-    }
-    #lean-airline-study .airline-map-card { overflow: hidden; }
-    #lean-airline-study .airline-map-caption {
-      padding: 0.65em 0.9em;
-      border-bottom: 1px solid #dee6ee;
-    }
-    #lean-airline-study .airline-map-stage { position: relative; }
-    #lean-airline-study .airline-map-label {
-      position: absolute;
-      top: 0.65em;
-      left: 0.8em;
-      z-index: 1;
-      margin: 0;
-      padding: 0.1em 0.65em;
-      border: 1px solid #dee6ee;
-      border-radius: 1em;
-      background: #fff;
-      color: #3e5d76;
-    }
-    #lean-airline-study .airline-networks {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: .75rem;
-      margin: 0;
-      padding: 0 1.125rem 1.125rem;
-    }
-    #lean-airline-study .airline-networks > div {
-      padding: .875rem 1rem;
-      border-radius: 16px;
-      background: rgba(255,255,255,.82);
-      -webkit-backdrop-filter: blur(6px);
-      backdrop-filter: blur(6px);
-      box-shadow: inset 0 0 0 1.5px #dde7f2;
-    }
-    #lean-airline-study .airline-networks > div:first-child { box-shadow: inset 0 0 0 1.5px #a9cbea; }
-    #lean-airline-study .airline-networks dt {
-      margin: 0; color: #3f7fd0;
-      font: 500 .6875rem/1.6 ui-monospace, Menlo, monospace;
-      letter-spacing: .14em; text-transform: uppercase;
-    }
-    #lean-airline-study .airline-networks dd { margin: 0; line-height: 1.6; }
-    #lean-airline-study .airline-networks strong {
-      display: block; margin-top: .25rem; font-size: 1rem; font-weight: 900; color: #1e3f78;
-    }
-    #lean-airline-study .airline-networks dd span {
-      display: block; margin-top: .125rem; font-size: .8125rem; font-weight: 700; color: #6a778b;
-    }
-    #lean-airline-study :is(.airline-model, .airline-evaluation) {
-      margin: 0;
-      min-width: 0;
-      padding: 1.25rem clamp(.875rem, 2cqi, 1.5rem);
-      border: 1.5px solid #a9cbea;
-      border-radius: 22px;
-      background: #fff;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 14px 32px -18px rgba(29,53,87,.32), 0 2px 6px -2px rgba(29,53,87,.1);
-    }
-    #lean-airline-study .airline-evaluation { display: flex; flex-direction: column; }
-    #lean-airline-study :is(.airline-model, .airline-evaluation) > h3 { font-size: .875rem; line-height: 1.5; }
-    #lean-airline-study .airline-model > h3 {
-      margin: 0 0 .375rem; padding: 0;
-      color: #1e3f78;
-      text-decoration: underline; text-underline-offset: .2em;
-    }
-    #lean-airline-study .airline-model p { margin: 0; font-size: .875rem; line-height: 1.6; color: #526077; }
-    #lean-airline-study .airline-formulation {
-      margin: .875rem 0 .625rem; padding: .875rem clamp(.5rem, 1.25cqi, 1rem);
-      border: 1.5px solid #dde7f2; border-radius: 16px; background: #f5f8fc;
-    }
-    #lean-airline-study .airline-equations {
-      display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
-      align-items: baseline; column-gap: .35rem;
-      font: italic 1.09375rem/1.9 "Times New Roman", Times, serif; color: #1b2435;
-    }
-    #lean-airline-study .airline-equations > span {
-      font: bold .8125rem/1.3 Georgia, serif; color: #58667a;
-    }
-    #lean-airline-study .airline-equations > span:nth-child(3n) {
-      font-size: .75rem; color: #3767a7; text-align: right;
-    }
-    #lean-airline-study .airline-equations .term { white-space: nowrap; }
-    #lean-airline-study .airline-equations sub { font-size: .62em; line-height: 0; }
-    #lean-airline-study .airline-model p:last-child { font-size: .8125rem; }
-    #lean-airline-study .airline-model p sub { font-size: .7em; line-height: 0; }
-    #lean-airline-study .airline-evaluation h3 {
-      margin: 0 0 .5rem; padding: 0; color: #526077;
-    }
-    #lean-airline-study .airline-results {
-      flex: 1;
-      display: grid;
-      grid-template-rows: repeat(2, 1fr);
-      gap: .75rem;
-    }
-    #lean-airline-study .airline-metric {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      margin: 0;
-      padding: .875rem 1rem;
-      border: 1px solid #dde7f2;
-      border-radius: 16px;
-      background: #f5f8fc;
-    }
-    #lean-airline-study .airline-metric h4 {
-      margin: 0 0 .8rem; font-size: .9375rem; line-height: 1.6; color: #3d495d;
-    }
-    #lean-airline-study .airline-scores {
-      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;
-    }
-    #lean-airline-study .airline-score { display: flex; flex-direction: column; }
-    #lean-airline-study .airline-score strong {
-      font-size: 1.5rem; line-height: 1.35; color: #1e3f78; font-variant-numeric: tabular-nums;
-    }
-    #lean-airline-study .airline-score:nth-child(2) strong { color: #547dad; }
-    #lean-airline-study .airline-score small { font-size: .75rem; line-height: 1.5; color: #58667a; }
-    @container (min-width: 65em) {
-      #lean-airline-study .airline-metric h4 { margin-bottom: .375rem; }
-    }
-    @container (min-width: 32em) and (max-width: 57em) {
-      #lean-airline-study .airline-layout {
-        gap: 0.75em;
-      }
-    }
-    @container (width < 32em) {
-      #lean-airline-study .airline-layout,
-      #lean-airline-study .airline-networks { grid-template-columns: minmax(0, 1fr); }
-    }
-  </style>
+    </div>
+  </section>
+  <section class="section" id="selected-projects" aria-labelledby="projects-heading">
+    <h2 id="projects-heading">Selected Projects</h2>
+    <section id="lean-airline-study" aria-labelledby="lean-project-title">
   <header class="project-heading">
     <h3 id="lean-project-title">Agentic LLM for Optimization Model Formulation</h3>
     <span class="project-links">
@@ -217,49 +49,13 @@ Ruihao Zhu is an Assistant Professor at the Cornell SC Johnson College of Busine
       &middot; <a href="https://github.com/CoraLiang01/lean-llm-opt"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNiAwQzcuMTYgMCAwIDcuMTYgMCAxNkMwIDIzLjA4IDQuNTggMjkuMDYgMTAuOTQgMzEuMThDMTEuNzQgMzEuMzIgMTIuMDQgMzAuODQgMTIuMDQgMzAuNDJDMTIuMDQgMzAuMDQgMTIuMDIgMjguNzggMTIuMDIgMjcuNDRDOCAyOC4xOCA2Ljk2IDI2LjQ2IDYuNjQgMjUuNTZDNi40NiAyNS4xIDUuNjggMjMuNjggNSAyMy4zQzQuNDQgMjMgMy42NCAyMi4yNiA0Ljk4IDIyLjI0QzYuMjQgMjIuMjIgNy4xNCAyMy40IDcuNDQgMjMuODhDOC44OCAyNi4zIDExLjE4IDI1LjYyIDEyLjEgMjUuMkMxMi4yNCAyNC4xNiAxMi42NiAyMy40NiAxMy4xMiAyMy4wNkM5LjU2IDIyLjY2IDUuODQgMjEuMjggNS44NCAxNS4xNkM1Ljg0IDEzLjQyIDYuNDYgMTEuOTggNy40OCAxMC44NkM3LjMyIDEwLjQ2IDYuNzYgOC44MiA3LjY0IDYuNjJDNy42NCA2LjYyIDguOTggNi4yIDEyLjA0IDguMjZDMTMuMzIgNy45IDE0LjY4IDcuNzIgMTYuMDQgNy43MkMxNy40IDcuNzIgMTguNzYgNy45IDIwLjA0IDguMjZDMjMuMSA2LjE4IDI0LjQ0IDYuNjIgMjQuNDQgNi42MkMyNS4zMiA4LjgyIDI0Ljc2IDEwLjQ2IDI0LjYgMTAuODZDMjUuNjIgMTEuOTggMjYuMjQgMTMuNCAyNi4yNCAxNS4xNkMyNi4yNCAyMS4zIDIyLjUgMjIuNjYgMTguOTQgMjMuMDZDMTkuNTIgMjMuNTYgMjAuMDIgMjQuNTIgMjAuMDIgMjYuMDJDMjAuMDIgMjguMTYgMjAgMjkuODggMjAgMzAuNDJDMjAgMzAuODQgMjAuMyAzMS4zNCAyMS4xIDMxLjE4QzI3LjQyIDI5LjA2IDMyIDIzLjA2IDMyIDE2QzMyIDcuMTYgMjQuODQgMCAxNiAwVjBaIiBmaWxsPSIjMjQyOTJFIi8+Cjwvc3ZnPgo=" width="16" height="16" alt="">Code</a>
     </span>
   </header>
-  <p class="big" align="justify">
+  <p class="big">
     LEAN-LLM-OPT turns problem descriptions and data tables into optimization models and executable solver code.
   </p>
   <figure class="airline-map-card">
     <figcaption class="airline-map-caption"><strong>Case study.</strong> Build models to decide how much capacity to offer at each fare and which flights to operate in a simulated network.</figcaption>
     <div class="airline-map-stage">
       <p class="big airline-map-label">Schematic network</p>
-      <style>
-.lean-route-map {
-  position: relative;
-  container-type: inline-size;
-  isolation: isolate;
-  overflow: hidden;
-  width: 100%;
-  font: inherit;
-  background: radial-gradient(ellipse at 42% 62%, #eef4fb, #fff 72%);
-}
-.lean-route-map .lean-geo-view { position: relative; }
-.lean-route-map .lean-geo-view > svg { display: block; width: 100%; height: auto; }
-@container (max-width: 28em) {
-  .lean-route-map .lean-geo-view { width: 140%; margin-left: -20%; }
-}
-.lean-route-map .lean-route-label {
-  position: absolute;
-  z-index: 1;
-  transform: translate(.72em, -50%);
-  color: #1b2435;
-  font: 1em/1.12 Georgia, serif;
-  white-space: nowrap;
-  text-shadow: 0 1px 2px white, 0 -1px 2px white, 1px 0 2px white, -1px 0 2px white;
-}
-.lean-route-map .lean-route-code { display: block; font-weight: bold; }
-.lean-route-map .lean-route-hub-label {
-  transform: translate(calc(-100% - .82em), -50%);
-  text-align: right;
-}
-.lean-route-map .lean-route-hub-label .lean-route-code { color: #ab2d21; }
-.lean-route-map .lean-route-still { display: none; }
-@media (prefers-reduced-motion: reduce) {
-  .lean-route-map .lean-route-aircraft { display: none; }
-  .lean-route-map .lean-route-still { display: inline; }
-}
-</style>
 <div class="lean-route-map" role="img" aria-label="Simulated Singapore Airlines network. Solid routes connect Singapore, Hong Kong and Manila. Dotted lines illustrate the larger network.">
   <!-- Coastline geometry adapted from the project's Natural Earth map. -->
   <div class="lean-geo-view">
@@ -312,7 +108,7 @@ Ruihao Zhu is an Assistant Professor at the Cornell SC Johnson College of Busine
   </figure>
   <div class="airline-layout" id="lean-airline-results">
     <div class="airline-model">
-      <h3>Sales-based linear program (SBLP)</h3>
+      <h4 class="panel-heading">Sales-based linear program (SBLP)</h4>
       <p>The program maximizes ticket revenue under the general attraction model of passenger choice.</p>
       <div class="airline-formulation" role="region" tabindex="0" aria-label="Sales-based linear program">
         <div class="airline-equations">
@@ -326,17 +122,17 @@ Ruihao Zhu is an Assistant Professor at the Cornell SC Johnson College of Busine
         <i>x<sub>lkj</sub> ≤ M y<sub>lk</sub></i> and <i>Σ y<sub>lk</sub> ≤ Z</i>.</p>
     </div>
     <div class="airline-evaluation">
-      <h3>Modeling accuracy</h3>
+      <h4 class="panel-heading">Modeling accuracy</h4>
       <div class="airline-results">
         <section class="airline-metric">
-          <h4>Fare-class capacity allocation</h4>
+          <h5>Fare-class capacity allocation</h5>
           <div class="airline-scores">
             <div class="airline-score"><strong>93.3%</strong><small>GPT-4.1</small></div>
             <div class="airline-score"><strong>86.7%</strong><small>gpt-oss-20B</small></div>
           </div>
         </section>
         <section class="airline-metric">
-          <h4>Joint allocation and flight selection</h4>
+          <h5>Joint allocation and flight selection</h5>
           <div class="airline-scores">
             <div class="airline-score"><strong>92.1%</strong><small>GPT-4.1</small></div>
             <div class="airline-score"><strong>82.5%</strong><small>gpt-oss-20B</small></div>
@@ -346,11 +142,8 @@ Ruihao Zhu is an Assistant Professor at the Cornell SC Johnson College of Busine
     </div>
   </div>
 </section>
+  </section>
 
-
-
-</td>
-</tr>
-</table>
+  </main>
 </body>
 </html>

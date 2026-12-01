@@ -1,0 +1,314 @@
+
+	#lean-airline-study .project-heading h3 {
+  	  color: #2D3748;
+	}
+    #lean-airline-study {
+      container-type: inline-size;
+      margin: 0 0 1em;
+      font-family: inherit;
+      font-size: inherit;
+      line-height: 1.8;
+    }
+    #lean-airline-study .airline-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+      align-items: stretch;
+      gap: 1em;
+      margin-top: 0.8em;
+    }
+    #lean-airline-study .project-heading {
+      padding: 0.35em 0;
+    }
+    #lean-airline-study .project-heading h3 { margin: 0; padding: 0; }
+    #lean-airline-study .project-links { display: block; margin-top: 0.18em; }
+    #lean-airline-study .project-links a { white-space: nowrap; }
+    #lean-airline-study .project-links img {
+      width: 1em;
+      height: 1em;
+      margin-inline-end: 0.3em;
+      vertical-align: -0.13em;
+    }
+    #lean-airline-study .airline-map-card {
+      margin: 0;
+      border: 1px solid #c5d5e5;
+      border-radius: 0.8em;
+      background: #fff;
+    }
+    #lean-airline-study .airline-map-card { overflow: hidden; }
+    #lean-airline-study .airline-map-caption {
+      padding: 0.65em 0.9em;
+      border-bottom: 1px solid #dee6ee;
+    }
+    #lean-airline-study .airline-map-stage { position: relative; }
+    #lean-airline-study .airline-map-label {
+      position: absolute;
+      top: 0.65em;
+      left: 0.8em;
+      z-index: 1;
+      margin: 0;
+      padding: 0.1em 0.65em;
+      border: 1px solid #dee6ee;
+      border-radius: 1em;
+      background: #fff;
+      color: #3e5d76;
+    }
+    #lean-airline-study .airline-networks {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .75rem;
+      margin: 0;
+      padding: 0 1.125rem 1.125rem;
+    }
+    #lean-airline-study .airline-networks > div {
+      padding: .875rem 1rem;
+      border-radius: 16px;
+      background: rgba(255,255,255,.82);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+      box-shadow: inset 0 0 0 1.5px #dde7f2;
+    }
+    #lean-airline-study .airline-networks > div:first-child { box-shadow: inset 0 0 0 1.5px #a9cbea; }
+    #lean-airline-study .airline-networks dt {
+      margin: 0; color: #3f7fd0;
+      font: 500 .6875rem/1.6 ui-monospace, Menlo, monospace;
+      letter-spacing: .14em; text-transform: uppercase;
+    }
+    #lean-airline-study .airline-networks dd { margin: 0; line-height: 1.6; }
+    #lean-airline-study .airline-networks strong {
+      display: block; margin-top: .25rem; font-size: 1rem; font-weight: 900; color: #1e3f78;
+    }
+    #lean-airline-study .airline-networks dd span {
+      display: block; margin-top: .125rem; font-size: .8125rem; font-weight: 700; color: #6a778b;
+    }
+    #lean-airline-study :is(.airline-model, .airline-evaluation) {
+      margin: 0;
+      min-width: 0;
+      padding: 1.25rem clamp(.875rem, 2cqi, 1.5rem);
+      border: 1.5px solid #a9cbea;
+      border-radius: 22px;
+      background: #fff;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 14px 32px -18px rgba(29,53,87,.32), 0 2px 6px -2px rgba(29,53,87,.1);
+    }
+    #lean-airline-study .airline-evaluation { display: flex; flex-direction: column; }
+    #lean-airline-study :is(.airline-model, .airline-evaluation) > h3 { font-size: .875rem; line-height: 1.5; }
+    #lean-airline-study .airline-model > h3 {
+      margin: 0 0 .375rem; padding: 0;
+      color: #1e3f78;
+      text-decoration: underline; text-underline-offset: .2em;
+    }
+    #lean-airline-study .airline-model p { margin: 0; font-size: .875rem; line-height: 1.6; color: #526077; }
+    #lean-airline-study .airline-formulation {
+      margin: .875rem 0 .625rem; padding: .875rem clamp(.5rem, 1.25cqi, 1rem);
+      border: 1.5px solid #dde7f2; border-radius: 16px; background: #f5f8fc;
+    }
+    #lean-airline-study .airline-equations {
+      display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: baseline; column-gap: .35rem;
+      font: italic 1.09375rem/1.9 "Times New Roman", Times, serif; color: #1b2435;
+    }
+    #lean-airline-study .airline-equations > span {
+      font: bold .8125rem/1.3 Georgia, serif; color: #58667a;
+    }
+    #lean-airline-study .airline-equations > span:nth-child(3n) {
+      font-size: .75rem; color: #3767a7; text-align: right;
+    }
+    #lean-airline-study .airline-equations .term { white-space: nowrap; }
+    #lean-airline-study .airline-equations sub { font-size: .62em; line-height: 0; }
+    #lean-airline-study .airline-model p:last-child { font-size: .8125rem; }
+    #lean-airline-study .airline-model p sub { font-size: .7em; line-height: 0; }
+    #lean-airline-study .airline-evaluation h3 {
+      margin: 0 0 .5rem; padding: 0; color: #526077;
+    }
+    #lean-airline-study .airline-results {
+      flex: 1;
+      display: grid;
+      grid-template-rows: repeat(2, 1fr);
+      gap: .75rem;
+    }
+    #lean-airline-study .airline-metric {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin: 0;
+      padding: .875rem 1rem;
+      border: 1px solid #dde7f2;
+      border-radius: 16px;
+      background: #f5f8fc;
+    }
+    #lean-airline-study .airline-metric h4 {
+      margin: 0 0 .8rem; font-size: .9375rem; line-height: 1.6; color: #3d495d;
+    }
+    #lean-airline-study .airline-scores {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;
+    }
+    #lean-airline-study .airline-score { display: flex; flex-direction: column; }
+    #lean-airline-study .airline-score strong {
+      font-size: 1.5rem; line-height: 1.35; color: #1e3f78; font-variant-numeric: tabular-nums;
+    }
+    #lean-airline-study .airline-score:nth-child(2) strong { color: #547dad; }
+    #lean-airline-study .airline-score small { font-size: .75rem; line-height: 1.5; color: #58667a; }
+    @container (min-width: 65em) {
+      #lean-airline-study .airline-metric h4 { margin-bottom: .375rem; }
+    }
+    @container (min-width: 32em) and (max-width: 57em) {
+      #lean-airline-study .airline-layout {
+        gap: 0.75em;
+      }
+    }
+    @container (width < 32em) {
+      #lean-airline-study .airline-layout,
+      #lean-airline-study .airline-networks { grid-template-columns: minmax(0, 1fr); }
+    }
+  
+
+.lean-route-map {
+  position: relative;
+  container-type: inline-size;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  font: inherit;
+  background: radial-gradient(ellipse at 42% 62%, #eef4fb, #fff 72%);
+}
+.lean-route-map .lean-geo-view { position: relative; }
+.lean-route-map .lean-geo-view > svg { display: block; width: 100%; height: auto; }
+@container (max-width: 28em) {
+  .lean-route-map .lean-geo-view { width: 140%; margin-left: -20%; }
+}
+.lean-route-map .lean-route-label {
+  position: absolute;
+  z-index: 1;
+  transform: translate(.72em, -50%);
+  color: #1b2435;
+  font: 1em/1.12 Georgia, serif;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px white, 0 -1px 2px white, 1px 0 2px white, -1px 0 2px white;
+}
+.lean-route-map .lean-route-code { display: block; font-weight: bold; }
+.lean-route-map .lean-route-hub-label {
+  transform: translate(calc(-100% - .82em), -50%);
+  text-align: right;
+}
+.lean-route-map .lean-route-hub-label .lean-route-code { color: #ab2d21; }
+.lean-route-map .lean-route-still { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .lean-route-map .lean-route-aircraft { display: none; }
+  .lean-route-map .lean-route-still { display: inline; }
+}
+
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("assets/source-sans-3.woff2") format("woff2");
+}
+:root {
+  --paper: #fdfdfb;
+  --ink: #232a2c;
+  --muted: #505b60;
+  --line: #d6dad7;
+  --red: #902d39;
+  --link: #245673;
+  --sans: "Source Sans 3", Arial, sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--serif); }
+a { color: var(--link); text-underline-offset: .22em; text-decoration-thickness: 1px; }
+a:hover { text-decoration: underline; }
+a:focus-visible, [tabindex="0"]:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+.skip { position: absolute; top: 0; left: .5rem; transform: translateY(-150%); padding: .5rem 1rem; background: white; z-index: 2; }
+.skip:focus { transform: none; }
+.wrap { max-width: 70rem; width: calc(100% - clamp(2.5rem, 10vw, 9rem)); margin-inline: auto; }
+.site-header { border-top: 3px solid var(--red); border-bottom: 1px solid var(--line); }
+.masthead { display: flex; align-items: center; flex-wrap: wrap; min-height: 3.75rem; gap: clamp(1rem, 2.6vw, 2rem); font: 500 1rem/1.3 var(--sans); }
+.masthead a { position: relative; padding: .75rem 0; text-decoration: none; color: var(--muted); }
+.masthead a:hover { color: var(--ink); text-decoration: underline; }
+.masthead a[aria-current] { color: var(--ink); font-weight: 650; }
+.masthead a[aria-current]::after { content: ""; position: absolute; bottom: .36rem; left: 0; right: 0; height: 2px; background: var(--red); }
+.profile { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(13rem, .8fr); grid-template-areas: "identity portrait" "contact portrait"; align-content: center; align-items: end; gap: 1.4rem clamp(2.5rem, 8vw, 7.75rem); padding: clamp(2.5rem, 5vw, 4.25rem) 0; }
+.identity { grid-area: identity; }
+.eyebrow { margin: 0 0 .55rem; font: 600 .8rem/1.4 var(--sans); color: var(--red); letter-spacing: .115em; text-transform: uppercase; }
+h1 { margin: 0; font: normal clamp(2.35rem, 3.7vw, 3.15rem)/1.1 var(--serif); letter-spacing: -.04em; }
+.field { max-width: 31ch; margin: 1rem 0 .6rem; font: normal clamp(1.25rem, 2.1vw, 1.65rem)/1.3 var(--serif); letter-spacing: -.025em; }
+.affiliation { margin: 0; color: var(--muted); font: 1.05rem/1.48 var(--sans); }
+.portrait { grid-area: portrait; display: block; width: 100%; max-width: 19.75rem; aspect-ratio: 1; height: auto; align-self: center; justify-self: end; border-radius: 3px; }
+.contact { grid-area: contact; align-self: start; font: 1rem/1.55 var(--sans); }
+.contact p { margin: 0; }
+.contact-links { display: flex; align-items: center; flex-wrap: wrap; gap: 0 .55rem; }
+.contact-links a { text-decoration: underline; text-decoration-color: #a8bac0; }
+.contact-links a:hover { text-decoration-color: currentColor; }
+.link-dot { color: #707c81; }
+.section { display: grid; grid-template-columns: minmax(8.5rem, .55fr) minmax(0, 2fr); gap: 1rem clamp(1.8rem, 5.5vw, 5.1rem); padding: clamp(2rem, 4vw, 3.25rem) 0; border-top: 1px solid var(--line); }
+.section > h2 { margin: 0; padding-top: .1rem; font: 500 clamp(1.5rem, 2.3vw, 1.85rem)/1.17 var(--serif); letter-spacing: -.04em; }
+.bio-copy { max-width: 70ch; }
+.bio-copy p { margin: 0; font-size: 1.075rem; line-height: 1.7; }
+.listing-page { padding-bottom: 4rem; }
+.listing-header { padding: clamp(2rem, 4vw, 3.5rem) 0 clamp(1.8rem, 3vw, 2.4rem); }
+.section-links { display: flex; flex-wrap: wrap; gap: .45rem 1.25rem; margin-top: 1.2rem; font: 500 1rem/1.5 var(--sans); }
+.section-links a { text-decoration-color: #a8bac0; }
+.catalog-section { display: grid; grid-template-columns: minmax(9rem, .55fr) minmax(0, 2fr); column-gap: clamp(1.8rem, 5.5vw, 5.1rem); padding: clamp(1.7rem, 3vw, 2.6rem) 0; border-top: 1px solid var(--line); }
+.catalog-section h2 { margin: 0; font: 500 clamp(1.35rem, 2vw, 1.7rem)/1.2 var(--serif); letter-spacing: -.035em; scroll-margin-top: 1rem; }
+.publication-list, .awards-list { margin: 0; padding: 0; list-style: none; }
+.publication-list > li { margin: 0; padding-block: 1.15rem; border-top: 1px solid #e4e7e5; }
+.publication-list > li:first-child, .awards-list > li:first-child { border-top: 0; padding-top: 0; }
+.publication-list > li:last-child, .awards-list > li:last-child { padding-bottom: 0; }
+.publication-title { margin: 0 0 .32rem; font: 500 clamp(1.19rem, 1.7vw, 1.45rem)/1.27 var(--serif); letter-spacing: -.019em; }
+.publication-title a { color: #233f52; text-decoration: none; }
+.publication-title a:hover { color: var(--link); text-decoration: underline; }
+.authors, .venue { margin: .16rem 0 0; font: 1rem/1.48 var(--sans); color: var(--muted); }
+.venue { color: #35444c; }
+.publication-notes { margin: .45rem 0 0; padding-inline-start: 1.1rem; font: .94rem/1.48 var(--sans); color: var(--muted); }
+.publication-notes > li + li { margin-top: .18rem; }
+.publication-notes li::marker { color: #91999b; }
+.publication-notes .recognition { color: #7d303b; }
+.awards-list > li { padding: .8rem 0; border-top: 1px solid #e4e7e5; font-size: 1.08rem; }
+.awards-list em { color: var(--red); }
+.awards-group h2 { font-variant-numeric: lining-nums tabular-nums; }
+#lean-airline-study { line-height: 1.6; margin: 0; }
+#lean-airline-study .project-heading { padding: 0; }
+#lean-airline-study .project-heading h3 { margin: 0; color: #2d3748; font: normal clamp(1.55rem, 2.55vw, 2.08rem)/1.15 var(--serif); letter-spacing: -.035em; }
+#lean-airline-study .project-links { margin: .65rem 0; color: #64767c; font: 500 1rem/1.55 var(--sans); }
+#lean-airline-study .project-links a { text-decoration: none; }
+#lean-airline-study .project-links a:hover { text-decoration: underline; }
+#lean-airline-study > p { margin: .7rem 0 1.25rem; }
+#lean-airline-study .airline-map-card { border-radius: .55rem; border-color: #c9d7df; }
+#lean-airline-study .airline-map-caption { padding: .8rem 1rem; font-size: 1rem; }
+#lean-airline-study .airline-map-label { font: 500 .86rem/1.45 var(--sans); padding: .2rem .7rem; }
+#lean-airline-study .airline-networks { padding: .75rem; gap: .65rem; }
+#lean-airline-study .airline-networks > div { border-radius: .35rem; padding: .7rem .85rem; }
+#lean-airline-study .airline-networks dt { font: 650 .76rem/1.4 var(--sans); letter-spacing: .065em; color: #385874; }
+#lean-airline-study .airline-networks dd span { color: #536070; font: 400 .88rem/1.45 var(--sans); }
+#lean-airline-study :is(.airline-model, .airline-evaluation) { border-radius: .5rem; box-shadow: none; border: 1px solid #c9d7df; }
+#lean-airline-study .panel-heading { margin: 0 0 .6rem; color: #263d52; font: 650 1rem/1.35 var(--sans); }
+#lean-airline-study .airline-formulation, #lean-airline-study .airline-metric { border-radius: .35rem; }
+#lean-airline-study .airline-metric h5 { margin: 0 0 .55rem; color: #354457; font: 600 .98rem/1.3 var(--sans); }
+#lean-airline-study .airline-score small { font: .82rem/1.4 var(--sans); }
+#lean-airline-study .airline-formulation { overflow-x: auto; }
+#lean-airline-study .airline-layout { gap: .8rem; }
+@container (width < 38rem) {
+  #lean-airline-study .airline-layout { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 54rem) {
+  .section, .catalog-section { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .section > h2 { font-size: 1.45rem; }
+  .bio-copy { max-width: 70ch; }
+}
+@media (max-width: 40rem) {
+  .masthead { min-height: 3.25rem; font-size: .95rem; gap: 1.15rem; }
+  .profile { grid-template-columns: 1fr; grid-template-areas: "portrait" "identity" "contact"; gap: 1.25rem; padding: 2rem 0 2.1rem; }
+  .portrait { width: 7rem; justify-self: start; }
+  .eyebrow { margin-bottom: .35rem; }
+  h1 { font-size: 2.15rem; }
+  .field { margin: .7rem 0 .5rem; max-width: 30ch; }
+  .affiliation { font-size: 1rem; }
+  .section { padding: 1.8rem 0; gap: 1rem; }
+  .section > h2 { font-size: 1.45rem; }
+}
+@container (width < 20rem) {
+  .lean-route-map .lean-route-hub-label {
+    transform: translate(.65rem, -72%);
+    text-align: left;
+  }
+}
