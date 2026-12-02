@@ -303,6 +303,7 @@ h1, .site-name { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var
 #lean-airline-study .airline-formulation, #lean-airline-study .airline-metric { border-radius: .35rem; }
 #lean-airline-study .airline-metric h5 { margin: 0 0 .55rem; color: #354457; font: 600 .98rem/1.3 var(--sans); }
 #lean-airline-study .airline-score small { font: .82rem/1.4 var(--sans); }
+#lean-airline-study .airline-score small span { white-space: nowrap; }
 #lean-airline-study .airline-formulation { overflow-x: auto; }
 #lean-airline-study .airline-layout { gap: .8rem; }
 @container (width < 38rem) {
