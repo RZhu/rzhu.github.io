@@ -250,7 +250,7 @@ h1, .site-name { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var
 .contact-links a { text-decoration: underline; text-decoration-color: #a8bac0; }
 .contact-links a:hover { text-decoration-color: currentColor; }
 .link-dot { color: #707c81; }
-.section { --section-heading-size: clamp(1.5rem, 2.3vw, 1.85rem); display: grid; grid-template-columns: minmax(8.5rem, .55fr) minmax(0, 2fr); gap: 1rem clamp(1.8rem, 5.5vw, 5.1rem); padding: clamp(2rem, 4vw, 3.25rem) 0; border-top: 1px solid var(--line); }
+.section { --section-heading-size: clamp(1.4375rem, 2.15vw, 1.75rem); display: grid; grid-template-columns: minmax(8.5rem, .55fr) minmax(0, 2fr); gap: 1rem clamp(1.8rem, 5.5vw, 5.1rem); padding: clamp(2rem, 4vw, 3.25rem) 0; border-top: 1px solid var(--line); }
 .section > h2 { margin: 0; padding-top: .1rem; font: 500 var(--section-heading-size)/1.17 var(--serif); letter-spacing: -.04em; }
 .bio-copy { display: block; }
 .bio-copy p {
@@ -273,6 +273,8 @@ h1, .site-name { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var
 .publication-title { margin: 0 0 .32rem; font: 500 clamp(1.19rem, 1.7vw, 1.45rem)/1.27 var(--serif); letter-spacing: -.019em; }
 .publication-title a { color: #233f52; text-decoration: none; }
 .publication-title a:hover { color: var(--link); text-decoration: underline; }
+.project-heading h3 a { text-decoration-line: underline; text-decoration-color: #597689; }
+.project-heading h3 a:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 .authors, .venue { margin: .16rem 0 0; font: 1rem/1.48 var(--sans); color: var(--muted); }
 .venue { color: #35444c; }
 .publication-notes { margin: .45rem 0 0; padding-inline-start: 1.1rem; font: .94rem/1.48 var(--sans); color: var(--muted); }
@@ -308,7 +310,7 @@ h1, .site-name { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var
 }
 @media (max-width: 54rem) {
   .section, .catalog-section { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
-  .section { --section-heading-size: 1.45rem; }
+  .section { --section-heading-size: 1.375rem; }
 }
 @media (max-width: 40rem) {
   .masthead { min-height: 3.25rem; font-size: 1.0625rem; gap: 1.15rem; }
