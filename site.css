@@ -374,6 +374,9 @@ h1, .site-name { margin: 0; font: normal clamp(1.85rem, 3.25vw, 2.45rem)/1.1 var
 }
 .home-reading .section > h2 { padding: 0; margin-bottom: 1.15rem; }
 
+@media (width > 48rem) {
+  .profile-details .portrait { width: min(98%, 19.25rem); }
+}
 @media (max-width: 48rem) {
   .home-columns { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
   .profile-details {
